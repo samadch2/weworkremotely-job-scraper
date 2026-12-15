@@ -34,7 +34,6 @@ weworkremotely-job-scraper/
 ├── weworkremotely_jobs_rss.csv
 ├── remote.png
 └── README.md
-remote.png
 ```
 
 The script also generates:
